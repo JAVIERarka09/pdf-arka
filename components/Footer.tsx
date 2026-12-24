@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
 
         <p className="text-xs text-slate-400">
-          © {new Date().getFullYear()} Javier. Semua proses konversi
+          © 2026 Javier. Semua proses konversi
           berjalan 100% di browser Anda.
         </p>
 
